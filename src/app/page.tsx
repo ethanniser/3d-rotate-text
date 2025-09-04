@@ -1,10 +1,11 @@
 "use client";
 
+import Letter3DSwap from "@/components/fancy/text/letter-3d-swap";
 import TextRotate from "@/components/fancy/text/text-rotate";
 
 export default function Preview() {
   return (
-    <div className="w-dvw h-dvh text-5xl flex flex-row items-center justify-center">
+    <div className="w-dvw h-dvh text-5xl flex flex-col items-center justify-center gap-10">
       <TextRotate
         texts={[
           "The Next Viral Idea",
@@ -29,6 +30,21 @@ export default function Preview() {
         transition={{ type: "spring", damping: 30, stiffness: 400 }}
         rotationInterval={2000}
       />
+      <Letter3DSwap
+        mainClassName=""
+        frontFaceClassName={`bg-background text-foreground`}
+        secondFaceClassName={`bg-background text-foreground`}
+        rotateDirection="top"
+        staggerDuration={0.03}
+        staggerFrom="first"
+        transition={{
+          type: "spring",
+          damping: 25,
+          stiffness: 160,
+        }}
+      >
+        SET YOUR MIND TO IT
+      </Letter3DSwap>
     </div>
   );
 }
