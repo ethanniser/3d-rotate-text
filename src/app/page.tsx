@@ -2,23 +2,18 @@
 
 import Letter3DSwap from "@/components/fancy/text/letter-3d-swap";
 import TextRotate from "@/components/fancy/text/text-rotate";
+import TextRotate3D from "@/components/fancy/text/text-rotate-3d";
 
 export default function Preview() {
   return (
     <div className="w-dvw h-dvh text-5xl flex flex-col items-center justify-center gap-10">
       <TextRotate
         texts={[
-          "The Next Viral Idea",
-          "Your Passion Project",
-          "Your New Identity",
-          "Something Legendary",
-          "Your Next Side Hustle",
-          "Your Boldest Idea Yet",
-          "Your Personal Brand",
-          "Your Portfolio Site",
-          "That Business Idea",
-          "An Online Storefront",
-          "A Future Success Story",
+          "Build Something Amazing",
+          "Create Your Dreams",
+          "Make It Happen",
+          "Start Today",
+          "Never Give Up",
         ]}
         mainClassName=""
         staggerFrom={"last"}
@@ -45,6 +40,28 @@ export default function Preview() {
       >
         SET YOUR MIND TO IT
       </Letter3DSwap>
+
+      <TextRotate3D
+        texts={[
+          "Build Something Amazing",
+          "Create Your Dreams",
+          "Make It Happen",
+          "Start Today",
+          "Never Give Up",
+        ]}
+        mainClassName=""
+        frontFaceClassName="bg-background text-foreground"
+        secondFaceClassName="bg-background text-foreground"
+        rotateDirection="top"
+        staggerDuration={0.03}
+        staggerFrom="first"
+        transition={{
+          type: "spring",
+          damping: 25,
+          stiffness: 160,
+        }}
+        rotationInterval={2500}
+      />
     </div>
   );
 }
